@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sqrt-cpu-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sqrt-cpu
+  template:
+    metadata:
+      labels:
+        app: sqrt-cpu
+    spec:
+      containers:
+      - name: sqrt-cpu
+        image: acraksdemo4132.azurecr.io/cpu_load:1
+        resources:
+          requests:
+            cpu: "100m"
+          limits:
+            cpu: "500m"
+

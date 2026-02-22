@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		  <meta charset="UTF-8">
+		    <title>Welcome to AKS</title>
+		      <style>
+    body {
+	          font-family: Arial, sans-serif;
+		        background-color: #0f172a;
+			      color: #e5e7eb;
+			            text-align: center;
+				          padding-top: 100px;
+					      }
+        h1 {
+		      color: #38bdf8;
+		          }
+	    .box {
+		          background: #020617;
+			        padding: 40px;
+				      margin: auto;
+				            width: 60%;
+					          border-radius: 10px;
+						      }
+	      </style>
+	</head>
+	<body>
+		  <div class="box">
+			      <h1>🚀 AKS Deployment Successful</h1>
+			          <p>This application is running on <strong>Azure Kubernetes Service</strong>.</p>
+				      <p>Container Image pulled from <strong>Azure Container Registry</strong>.</p>
+				          <p><strong>Deployed via Kubernetes</strong></p>
+					    </div>
+	</body>
+</html>
